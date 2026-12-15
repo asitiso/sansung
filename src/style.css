@@ -1,0 +1,355 @@
+@font-face {
+  font-family: MapleStory;
+  src: url('/fonts/Maplestory-Bold.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --ink: #f6eddb;
+  --muted: #d6c5a8;
+  --warm: #f6d58c;
+  --mint: #d5f0ca;
+  --pine: #212b26;
+  --top: max(7px, env(safe-area-inset-top));
+  --right: max(10px, env(safe-area-inset-right));
+  --bottom: max(9px, env(safe-area-inset-bottom));
+  --left: max(10px, env(safe-area-inset-left));
+  font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", sans-serif;
+  font-size: 14px;
+  color: var(--ink);
+  background: #151e2c;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body, #game { margin: 0; width: 100%; height: 100%; overflow: hidden; overscroll-behavior: none; }
+body { -webkit-tap-highlight-color: transparent; user-select: none; }
+button { color: inherit; font: inherit; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+button:disabled { cursor: default; filter: saturate(.55) brightness(.7); }
+button:focus-visible { outline: 2px solid #faf0bd; outline-offset: 2px; }
+button:active:not(:disabled) { transform: translateY(1px); filter: brightness(1.16); }
+img { user-select: none; pointer-events: none; }
+p, h1, h2, dl, dd { margin: 0; }
+
+#game {
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(#122332b5, #192a2ddd), url('/art/landscape.webp') center 52% / cover;
+}
+#game[data-backdrop='red-cliff-day'] {
+  background: linear-gradient(#2f252b35, #30252f8c), url('/art/red-cliff-day.webp') center / cover;
+}
+#game[data-backdrop='red-cliff-night'] {
+  background: linear-gradient(#15253820, #171c3970), url('/art/red-cliff-night.webp') center / cover;
+}
+#game[data-backdrop='red-cliff-bridge-day'] {
+  background: linear-gradient(#2a273b20, #332d3c68), url('/art/red-cliff-bridge-day.webp') center / cover;
+}
+#game[data-backdrop='red-cliff-bridge-night'] {
+  background: linear-gradient(#19183020, #271f4370), url('/art/red-cliff-bridge-night.webp') center / cover;
+}
+#game[data-art-style='illustrated-128'][data-backdrop='red-cliff-bridge-day'] {
+  background: linear-gradient(#ffc08c10, #302b3b69), url('/art/illustrated-128/background.webp') center / cover;
+}
+#game[data-art-style='illustrated-128'][data-backdrop='red-cliff-bridge-night'] {
+  background: linear-gradient(#101c3a27, #201c392b), url('/art/illustrated-128/background.webp') center / cover;
+}
+
+#world { position: absolute; inset: 0; touch-action: none; }
+#world.valley-mist::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse at 51% 48%, transparent 51%, #71899a50 100%); }
+#world canvas { display: block; max-width: 100%; max-height: 100%; }
+#map-labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+
+.frame, .plaque, .game-button { border: solid transparent; border-image-repeat: stretch; }
+.frame { border-width: 15px; border-image-source: url('/art/panel.png'); border-image-slice: 28 fill; }
+.plaque { border-width: 10px; border-image-source: url('/art/plaque.png'); border-image-slice: 22 fill; }
+.game-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  gap: 6px;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 1px 7px 2px;
+  border-width: 12px;
+  border-image-source: url('/art/btn-wood.png');
+  border-image-slice: 25 fill;
+  background: transparent;
+  color: #fff5df;
+  font-weight: 800;
+  line-height: 1.16;
+  text-shadow: 0 1px 2px #180e08, 0 1px 3px #180e08;
+  white-space: nowrap;
+  filter: drop-shadow(0 2px 3px #0f14159c);
+}
+.game-button.jade { border-image-source: url('/art/btn-jade.png'); }
+.icon { width: 21px; height: 21px; object-fit: contain; flex: none; vertical-align: middle; }
+
+.title-screen, .result-screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(90deg,#111c2ce8 0%,#14223763 36%,#1a263327 70%), url('/art/landscape.webp') center / cover;
+  padding: var(--top) var(--right) var(--bottom) max(6.4vw, var(--left));
+}
+.title-content { max-width: 94%; }
+.title-screen.red-cliff-backdrop {
+  background-image: linear-gradient(90deg,#141929b8,#221e2f47 64%), url('/art/red-cliff-night.webp');
+}
+.title-screen.red-cliff-bridge-backdrop {
+  background-image: linear-gradient(90deg,#141929b8,#221e2f47 64%), url('/art/red-cliff-bridge-night.webp');
+}
+.title-screen.illustrated-128-backdrop {
+  background-image: linear-gradient(90deg,#171426d9,#231c3264 62%), url('/art/illustrated-128/background.webp'), url('/art/red-cliff-bridge-night.webp');
+  background-position: center;
+  background-size: cover;
+}
+.title-place { color: var(--warm); font-size: clamp(12px, 1.45vw, 21px); font-weight: 700; letter-spacing: .28em; margin-bottom: 12px; }
+h1, h2 { font-family: MapleStory, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; font-weight: 700; }
+.title-content h1 {
+  color: #fff0cd;
+  font-size: clamp(58px, min(12vw, 22vh), 144px);
+  letter-spacing: -.055em;
+  line-height: .91;
+  margin: 0 0 14px -4px;
+  text-shadow: 0 4px 2px #192131, 0 4px 26px #111620;
+}
+.title-content h1 span { display: block; margin: 8px 0 0 4px; font-size: .45em; letter-spacing: -.04em; }
+.title-intro { color: #f1e9dc; font-size: clamp(12px, 1.65vw, 19px); text-shadow: 0 2px 3px #111622; line-height: 1.4; }
+.title-actions, .result-actions { display: flex; gap: 8px; margin-top: 17px; }
+.title-actions .game-button { min-width: 126px; }
+.loading { margin-top: 10px; color: var(--muted); font-size: 12px; }
+
+#hud {
+  position: absolute;
+  inset: var(--top) var(--right) auto var(--left);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px;
+  pointer-events: none;
+}
+.hud-left, .hud-right, .resources { display: flex; gap: 5px; align-items: center; }
+.hud-right { justify-content: flex-end; }
+.calendar { display: grid; gap: 2px; min-width: 78px; padding: 3px 2px 2px 3px; text-shadow: 0 1px 2px #14201f, 0 1px 3px #121919; }
+.calendar strong { font-size: 15px; white-space: nowrap; }
+.calendar span { color: var(--warm); font-size: 11px; }
+.resource, .forecast {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 39px;
+  white-space: nowrap;
+  line-height: 1;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 1px 1px #1b120a;
+}
+.resource small { font-size: 10px; font-weight: 700; color: var(--mint); }
+.resource .icon { width: 20px; height: 20px; }
+.forecast { font-size: 12px; }
+.forecast .icon { width: 13px; height: 14px; }
+.hud-right .game-button { pointer-events: auto; font-size: 11px; min-height: 44px; padding-inline: 3px; }
+.map-label {
+  position: absolute;
+  transform: translate(-50%, 0);
+  border-width: 7px;
+  padding: 0 3px 1px;
+  line-height: 11px;
+  font-size: 10px;
+  white-space: nowrap;
+  color: #fff2d3;
+  text-shadow: 0 1px 2px #211310;
+}
+
+#commands {
+  position: absolute;
+  inset: auto var(--right) var(--bottom) var(--left);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 6px;
+  pointer-events: none;
+}
+.command-left, .command-right { display: flex; align-items: flex-end; gap: 5px; }
+#commands button, .title-actions button { pointer-events: auto; }
+
+#context { position: absolute; left: var(--left); right: var(--right); bottom: calc(var(--bottom) + 52px); pointer-events: none; }
+#context[data-mode="placement"] { right: max(26vw, var(--right)); }
+#context[data-mode="battle"] { bottom: calc(var(--bottom) + 3px); right: auto; }
+.help-bubble {
+  position: relative;
+  width: fit-content;
+  max-width: min(92%, 440px);
+  padding: 0 4px 1px;
+  color: #392a1b;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  border: 12px solid transparent;
+  border-image: url('/art/help-frame.png') 26 fill stretch;
+  filter: drop-shadow(0 3px 3px #111a1b89);
+  margin-bottom: 7px;
+}
+.help-tail { position: absolute; bottom: -23px; left: 9px; width: 23px; height: 15px; object-fit: contain; }
+.placement-panel, .report-panel, .troop-sheet { width: fit-content; max-width: 100%; pointer-events: auto; }
+.placement-panel { display: flex; align-items: center; gap: 9px; min-height: 52px; border-width: 13px; }
+.placement-panel p { color: var(--mint); font-size: 12px; line-height: 1.37; margin-top: 3px; }
+.placement-panel p.description { color: var(--muted); }
+.placement-panel p.invalid { color: #ffad91; }
+.placement-heading { display: flex; align-items: center; gap: 11px; }
+.placement-art { width: 44px; height: 36px; object-fit: contain; }
+.placement-panel .game-button { min-height: 44px; font-size: 11px; }
+.build-sheet { max-width: 730px; width: 100%; pointer-events: auto; }
+.frontier-build-list { border-top: 1px solid #d1a06d7a; padding-top: 5px; margin-top: 5px; }
+.frontier-build-list .build-card { min-height: 65px; }
+.frontier-build-list .build-art { height: 27px; }
+.sheet-heading { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 44px; }
+.sheet-heading strong { font-size: 15px; }
+.sheet-heading .game-button { min-height: 44px; font-size: 11px; }
+.build-list, .troop-list { display: flex; gap: 5px; overflow-x: auto; touch-action: pan-x; overscroll-behavior-inline: contain; scrollbar-width: thin; }
+.build-card {
+  width: 89px;
+  min-height: 89px;
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 0 2px;
+  background: none;
+  border-width: 8px;
+  font-size: 12px;
+  gap: 1px;
+}
+.build-art { height: 38px; width: 60px; object-fit: contain; }
+.costs, .costs span, .report-values, .report-values span { display: flex; align-items: center; gap: 3px; white-space: nowrap; }
+.costs { color: var(--warm); font-size: 10px; gap: 5px; }
+.costs .icon { width: 12px; height: 12px; }
+.troop-card { display: flex; align-items: center; background: none; min-height: 49px; border-width: 8px; text-align: left; flex: none; }
+.troop-card[aria-pressed="true"] { outline: 1px solid var(--warm); outline-offset: -2px; }
+.troop-card img { width: 37px; height: 34px; object-fit: contain; }
+.troop-card small { display: block; color: var(--muted); margin-top: 2px; }
+.lane-actions { display: flex; gap: 5px; margin-top: 6px; }
+.report-panel { min-width: 255px; }
+.forecast-panel ol { list-style: none; padding: 2px 4px 1px 0; margin: 0; max-height: min(40vh, 173px); overflow-y: auto; touch-action: pan-y; }
+.forecast-panel li { display: grid; grid-template-columns: max-content max-content 1fr; align-items: baseline; gap: 8px; padding: 5px 0; font-size: 12px; }
+.forecast-panel li + li { border-top: 1px solid #e4bd8854; }
+.forecast-panel li b { color: var(--warm); }
+.forecast-panel li small { color: var(--muted); font-size: 11px; }
+.forecast-panel li .icon { width: 14px; height: 14px; margin-right: 3px; }
+.report-panel p { margin-top: 7px; font-size: 12px; color: var(--muted); }
+.report-values { gap: 12px; font-size: 13px; }
+.battle-caption { display: flex; align-items: center; flex-direction: column; gap: 4px; font-size: 12px; text-shadow: 0 1px 2px #18121a; }
+.battle-caption progress { width: 75px; height: 5px; accent-color: #f1c681; }
+.guardian-control { display: grid; justify-items: center; }
+.guardian-control small { border-width: 7px; color: var(--mint); font-size: 10px; line-height: 1; margin-bottom: -1px; }
+#battle-events { z-index: 4; position: absolute; inset: calc(var(--top) + 47px) auto auto 50%; transform: translateX(-50%); display: grid; gap: 3px; justify-items: center; pointer-events: none; white-space: nowrap; }
+.boss-hud, .boss-warning { display: flex; gap: 5px; align-items: center; border-width: 8px; color: var(--warm); font-size: 12px; }
+.boss-warning { color: #ffbaa1; }
+.boss-warning.giant-smash-warning { color: #ffe8ae; text-shadow: 0 1px 2px #251210; }
+#boss-guard { color: var(--mint); white-space: nowrap; }
+.beacons { display: flex; gap: 5px; }
+.beacons img { width: 21px; height: 23px; object-fit: contain; filter: grayscale(.9) brightness(.5); }
+.beacons img.lit { filter: none; }
+.boss-hud .icon, .boss-warning .icon { width: 16px; height: 17px; }
+.boss-hud progress { width: clamp(82px, 16vw, 152px); height: 7px; accent-color: #f2b973; }
+.boss-warning progress { width: clamp(55px, 11vw, 88px); height: 5px; accent-color: #f08d6c; }
+.boss-warning.giant-smash-warning progress { accent-color: #ffc75a; }
+
+#overlay { position: absolute; inset: 0; z-index: 5; }
+#overlay:empty { display: none; }
+.modal-screen, .result-screen { display: grid; place-items: center; padding: var(--top) var(--right) var(--bottom) var(--left); }
+.modal-screen { position: absolute; inset: 0; background: #172130c7; }
+.trait-panel { width: min(700px, 95vw); max-height: calc(100% - 8px); padding: 4px 11px 5px; overflow: auto; }
+.modal-heading { display: grid; text-align: center; gap: 4px; margin-bottom: 10px; }
+.modal-heading p, .result-panel > p { color: var(--warm); font-weight: 700; font-size: 12px; }
+.modal-heading h2, .result-panel h2 { font-size: clamp(20px, 3.3vw, 34px); color: #f9e7c2; }
+.modal-heading > span { color: var(--muted); font-size: 12px; }
+.traits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.guardian-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.trait-card { display: flex; flex-direction: column; gap: 5px; background: none; text-align: center; align-items: center; padding: 0 2px 3px; min-width: 0; border-width: 9px; }
+.trait-card img { width: 100%; height: min(24vh, 114px); object-fit: contain; }
+.trait-card strong { color: var(--warm); font-size: 16px; line-height: 1.25; }
+.trait-card span { font-size: 12px; color: #f0e3d3; line-height: 1.4; }
+.upgrade-card img { height: min(21vh, 100px); }
+.upgrade-card[aria-pressed="true"] { outline: 2px solid #c4e4c5; outline-offset: -2px; }
+.upgrade-card .upgrade-range { color: var(--mint); font-size: 11px; margin-top: auto; }
+.upgrade-card .upgrade-cost { gap: 11px; font-size: 11px; color: var(--warm); }
+.upgrade-card .upgrade-cost.invalid { color: #ffb099; }
+.upgrade-actions { display: flex; justify-content: center; gap: 7px; margin-top: 8px; }
+.wall-actions { justify-content: flex-start; }
+.result-screen { background-image: linear-gradient(#1722376b, #14252d99), url('/art/landscape.webp'); }
+.result-screen.lost { background-image: linear-gradient(#190f2ea3, #211c25c9), url('/art/landscape.webp'); }
+.result-screen.red-cliff-backdrop { background-image: linear-gradient(#1722376b, #14252d99), url('/art/red-cliff-night.webp'); }
+.result-screen.red-cliff-backdrop.lost { background-image: linear-gradient(#190f2ea3, #211c25c9), url('/art/red-cliff-night.webp'); }
+.result-screen.red-cliff-bridge-backdrop { background-image: linear-gradient(#1722376b, #14252d99), url('/art/red-cliff-bridge-night.webp'); }
+.result-screen.red-cliff-bridge-backdrop.lost { background-image: linear-gradient(#190f2ea3, #211c25c9), url('/art/red-cliff-bridge-night.webp'); }
+.result-screen.illustrated-128-backdrop { background-image: linear-gradient(#1722376b, #14252d99), url('/art/illustrated-128/background.webp'), url('/art/red-cliff-bridge-night.webp'); }
+.result-screen.illustrated-128-backdrop.lost { background-image: linear-gradient(#190f2ea3, #211c25c9), url('/art/illustrated-128/background.webp'), url('/art/red-cliff-bridge-night.webp'); }
+.result-panel { min-width: min(400px, 94vw); max-width: 95%; display: grid; justify-items: center; gap: 9px; text-align: center; padding: 1px 15px 7px; }
+.result-panel .medal { width: 66px; height: 66px; object-fit: contain; }
+.result-panel dl { display: flex; justify-content: center; gap: 23px; }
+.result-panel dt { font-size: 12px; color: var(--muted); }
+.result-panel dd { font-size: 21px; font-weight: 800; color: var(--warm); margin-top: 2px; }
+.result-actions { margin-top: 3px; }
+
+#notice {
+  position: absolute;
+  z-index: 8;
+  top: calc(var(--top) + 49px);
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 88vw;
+  width: max-content;
+  pointer-events: none;
+  padding: 6px 11px;
+  color: #fff2d3;
+  background: #1d2a27ee;
+  border: 1px solid #b38d61;
+  font-size: 12px;
+}
+
+#orientation {
+  position: absolute;
+  z-index: 10;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 10px;
+  text-align: center;
+  background: #172130f6;
+  color: var(--ink);
+  padding: 20px;
+}
+#orientation p { color: var(--muted); }
+
+@media (max-width: 690px) {
+  .hud-left, .hud-right, .resources { gap: 2px; }
+  .calendar { min-width: 61px; }
+  .calendar strong { font-size: 12px; }
+  .resource, .forecast { gap: 2px; border-width: 8px; height: 34px; font-size: 12px; }
+  .resource .icon { width: 16px; height: 16px; }
+  .resource small { font-size: 9px; }
+  .resource.people { display: none; }
+  .hud-right .game-button { padding-inline: 0; }
+}
+
+@media (max-height: 350px) {
+  .trait-panel { padding: 1px 5px; }
+  .trait-card img { height: 21vh; }
+  .upgrade-card img { height: 15vh; }
+  .upgrade-card { gap: 3px; }
+  .title-place { margin-bottom: 8px; }
+  .title-actions { margin-top: 12px; }
+  .result-panel .medal { width: 51px; height: 51px; }
+}

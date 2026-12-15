@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#202940">
+    <meta name="description" content="고려풍 산성에서 적석 협곡 돌다리까지 이어지는 128밤의 침공을 막는 모바일 건물 디펜스.">
+    <link rel="icon" type="image/png" href="/art/moon.png">
+    <title>산성: 천 개의 밤</title>
+  </head>
+  <body>
+    <main id="game" aria-label="산성: 천 개의 밤">
+      <div id="world" aria-label="청솔 고을 지도"></div>
+      <div id="map-labels"></div>
+      <header id="hud" hidden></header>
+      <section id="battle-events" hidden></section>
+      <section id="context" hidden></section>
+      <footer id="commands" hidden></footer>
+      <div id="notice" role="status" hidden></div>
+      <div id="overlay"></div>
+      <section id="orientation" data-testid="orientation-hint" hidden>
+        <img src="/art/moon.png" alt="" width="42" height="42">
+        <h2>가로로 돌려 주세요</h2>
+        <p>청솔 고을의 두 방어로가 함께 보입니다.</p>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

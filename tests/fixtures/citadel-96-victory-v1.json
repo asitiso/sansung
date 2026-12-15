@@ -1,0 +1,1512 @@
+{
+  "phase": "victory",
+  "night": 96,
+  "resources": {
+    "grain": 142,
+    "wood": 35,
+    "coin": 114
+  },
+  "buildings": [
+    {
+      "id": 7804,
+      "kind": "gate",
+      "x": 12,
+      "y": 9,
+      "hp": 100,
+      "maxHp": 100,
+      "cooldown": 0
+    },
+    {
+      "id": 7805,
+      "kind": "house",
+      "x": 11,
+      "y": 7,
+      "hp": 50,
+      "maxHp": 50,
+      "cooldown": 0
+    },
+    {
+      "id": 7806,
+      "kind": "house",
+      "x": 12,
+      "y": 7,
+      "hp": 50,
+      "maxHp": 50,
+      "cooldown": 0
+    },
+    {
+      "id": 7807,
+      "kind": "farm",
+      "x": 9,
+      "y": 12,
+      "hp": 24,
+      "maxHp": 24,
+      "cooldown": 0
+    },
+    {
+      "id": 7808,
+      "kind": "well",
+      "x": 9,
+      "y": 13,
+      "hp": 36,
+      "maxHp": 36,
+      "cooldown": 0
+    },
+    {
+      "id": 7809,
+      "kind": "tower",
+      "x": 7,
+      "y": 8,
+      "hp": 65,
+      "maxHp": 65,
+      "cooldown": 0,
+      "branch": "marksman"
+    },
+    {
+      "id": 7810,
+      "kind": "tower",
+      "x": 17,
+      "y": 8,
+      "hp": 65,
+      "maxHp": 65,
+      "cooldown": 1100,
+      "branch": "marksman"
+    },
+    {
+      "id": 7814,
+      "kind": "tower",
+      "x": 8,
+      "y": 11,
+      "hp": 65,
+      "maxHp": 65,
+      "cooldown": 0,
+      "branch": "flame"
+    },
+    {
+      "id": 7815,
+      "kind": "tower",
+      "x": 16,
+      "y": 11,
+      "hp": 35,
+      "maxHp": 65,
+      "cooldown": 1100,
+      "branch": "exorcist"
+    },
+    {
+      "id": 7816,
+      "kind": "barracks",
+      "x": 11,
+      "y": 8,
+      "hp": 62,
+      "maxHp": 62,
+      "cooldown": 0
+    },
+    {
+      "id": 7818,
+      "kind": "workshop",
+      "x": 7,
+      "y": 9,
+      "hp": 44,
+      "maxHp": 44,
+      "cooldown": 0
+    },
+    {
+      "id": 7891,
+      "kind": "workshop",
+      "x": 17,
+      "y": 9,
+      "hp": 44,
+      "maxHp": 44,
+      "cooldown": 0
+    },
+    {
+      "id": 9107,
+      "kind": "tower",
+      "x": 10,
+      "y": 12,
+      "hp": 65,
+      "maxHp": 65,
+      "cooldown": 0
+    },
+    {
+      "id": 9108,
+      "kind": "tower",
+      "x": 11,
+      "y": 11,
+      "hp": 65,
+      "maxHp": 65,
+      "cooldown": 0,
+      "branch": "marksman"
+    },
+    {
+      "id": 9109,
+      "kind": "tower",
+      "x": 13,
+      "y": 11,
+      "hp": 65,
+      "maxHp": 65,
+      "cooldown": 0,
+      "branch": "marksman"
+    }
+  ],
+  "troops": [],
+  "enemies": [],
+  "speed": 1,
+  "paused": false,
+  "battle": {
+    "elapsed": 59600,
+    "spawned": 26,
+    "total": 26,
+    "defeated": 26
+  },
+  "selectedTrait": "stronghold",
+  "report": {
+    "night": 96,
+    "earned": {
+      "grain": 0,
+      "wood": 0,
+      "coin": 0
+    },
+    "spentGrain": 0,
+    "recruited": 0,
+    "repaired": 0,
+    "defeated": 26
+  },
+  "history": [
+    {
+      "night": 1,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 6
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 4
+    },
+    {
+      "night": 2,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 12,
+      "recruited": 2,
+      "repaired": 0,
+      "defeated": 7
+    },
+    {
+      "night": 3,
+      "earned": {
+        "grain": 8,
+        "wood": 20,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 6,
+      "defeated": 14
+    },
+    {
+      "night": 4,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 6,
+      "defeated": 14
+    },
+    {
+      "night": 5,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 10,
+      "defeated": 16
+    },
+    {
+      "night": 6,
+      "earned": {
+        "grain": 8,
+        "wood": 30,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 6,
+      "defeated": 22
+    },
+    {
+      "night": 7,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 6,
+      "defeated": 23
+    },
+    {
+      "night": 8,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 6,
+      "defeated": 26
+    },
+    {
+      "night": 9,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 6,
+      "defeated": 29
+    },
+    {
+      "night": 10,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 6,
+      "defeated": 30
+    },
+    {
+      "night": 11,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 6,
+      "defeated": 32
+    },
+    {
+      "night": 12,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 24,
+      "defeated": 30,
+      "support": {
+        "wood": 0,
+        "gateHp": 0
+      }
+    },
+    {
+      "night": 13,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 24,
+      "defeated": 22
+    },
+    {
+      "night": 14,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 24,
+      "defeated": 25
+    },
+    {
+      "night": 15,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 18,
+      "defeated": 27
+    },
+    {
+      "night": 16,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 6,
+      "defeated": 27
+    },
+    {
+      "night": 17,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 29
+    },
+    {
+      "night": 18,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 31
+    },
+    {
+      "night": 19,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 31
+    },
+    {
+      "night": 20,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 33
+    },
+    {
+      "night": 21,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 33
+    },
+    {
+      "night": 22,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 34
+    },
+    {
+      "night": 23,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 36
+    },
+    {
+      "night": 24,
+      "earned": {
+        "grain": 0,
+        "wood": 0,
+        "coin": 0
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 40
+    },
+    {
+      "night": 25,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 14
+    },
+    {
+      "night": 26,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 16
+    },
+    {
+      "night": 27,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 18
+    },
+    {
+      "night": 28,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 10,
+      "defeated": 17
+    },
+    {
+      "night": 29,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 18
+    },
+    {
+      "night": 30,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 23
+    },
+    {
+      "night": 31,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 24
+    },
+    {
+      "night": 32,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 23
+    },
+    {
+      "night": 33,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 24
+    },
+    {
+      "night": 34,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 15,
+      "defeated": 26
+    },
+    {
+      "night": 35,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 27
+    },
+    {
+      "night": 36,
+      "earned": {
+        "grain": 0,
+        "wood": 0,
+        "coin": 0
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 25
+    },
+    {
+      "night": 37,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 16
+    },
+    {
+      "night": 38,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 8,
+      "defeated": 17
+    },
+    {
+      "night": 39,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 10,
+      "defeated": 18
+    },
+    {
+      "night": 40,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 18
+    },
+    {
+      "night": 41,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 18
+    },
+    {
+      "night": 42,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 23
+    },
+    {
+      "night": 43,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 25
+    },
+    {
+      "night": 44,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 8,
+      "defeated": 25
+    },
+    {
+      "night": 45,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 26
+    },
+    {
+      "night": 46,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 25
+    },
+    {
+      "night": 47,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 26
+    },
+    {
+      "night": 48,
+      "earned": {
+        "grain": 0,
+        "wood": 0,
+        "coin": 0
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 26
+    },
+    {
+      "night": 49,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 16
+    },
+    {
+      "night": 50,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 18
+    },
+    {
+      "night": 51,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 19
+    },
+    {
+      "night": 52,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 19
+    },
+    {
+      "night": 53,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 20
+    },
+    {
+      "night": 54,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 24
+    },
+    {
+      "night": 55,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 25
+    },
+    {
+      "night": 56,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 26
+    },
+    {
+      "night": 57,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 26
+    },
+    {
+      "night": 58,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 26
+    },
+    {
+      "night": 59,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 27
+    },
+    {
+      "night": 60,
+      "earned": {
+        "grain": 0,
+        "wood": 0,
+        "coin": 0
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 26
+    },
+    {
+      "night": 61,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 7,
+      "defeated": 15
+    },
+    {
+      "night": 62,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 17
+    },
+    {
+      "night": 63,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 17
+    },
+    {
+      "night": 64,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 10,
+      "defeated": 18
+    },
+    {
+      "night": 65,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 19
+    },
+    {
+      "night": 66,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 24
+    },
+    {
+      "night": 67,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 7,
+      "defeated": 25
+    },
+    {
+      "night": 68,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 26
+    },
+    {
+      "night": 69,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 26
+    },
+    {
+      "night": 70,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 26
+    },
+    {
+      "night": 71,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 15,
+      "defeated": 27
+    },
+    {
+      "night": 72,
+      "earned": {
+        "grain": 0,
+        "wood": 0,
+        "coin": 0
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 28
+    },
+    {
+      "night": 73,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 6,
+      "defeated": 16
+    },
+    {
+      "night": 74,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 18,
+      "defeated": 18
+    },
+    {
+      "night": 75,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 18,
+      "defeated": 18
+    },
+    {
+      "night": 76,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 30,
+      "defeated": 19
+    },
+    {
+      "night": 77,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 28,
+      "defeated": 20
+    },
+    {
+      "night": 78,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 18,
+      "defeated": 24
+    },
+    {
+      "night": 79,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 18,
+      "defeated": 25
+    },
+    {
+      "night": 80,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 26,
+      "defeated": 27
+    },
+    {
+      "night": 81,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 18,
+      "defeated": 26
+    },
+    {
+      "night": 82,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 36,
+      "defeated": 26
+    },
+    {
+      "night": 83,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 30,
+      "defeated": 27
+    },
+    {
+      "night": 84,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 12,
+      "recruited": 2,
+      "repaired": 8,
+      "defeated": 26
+    },
+    {
+      "night": 85,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 18
+    },
+    {
+      "night": 86,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 18,
+      "defeated": 24
+    },
+    {
+      "night": 87,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 18,
+      "defeated": 25
+    },
+    {
+      "night": 88,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 29,
+      "defeated": 26
+    },
+    {
+      "night": 89,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 36,
+      "defeated": 26
+    },
+    {
+      "night": 90,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 30,
+      "defeated": 26
+    },
+    {
+      "night": 91,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 18,
+      "defeated": 25
+    },
+    {
+      "night": 92,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 0,
+      "defeated": 27
+    },
+    {
+      "night": 93,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 6,
+      "recruited": 1,
+      "repaired": 18,
+      "defeated": 27
+    },
+    {
+      "night": 94,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 28,
+      "defeated": 27
+    },
+    {
+      "night": 95,
+      "earned": {
+        "grain": 8,
+        "wood": 6,
+        "coin": 7
+      },
+      "spentGrain": 12,
+      "recruited": 2,
+      "repaired": 36,
+      "defeated": 31
+    },
+    {
+      "night": 96,
+      "earned": {
+        "grain": 0,
+        "wood": 0,
+        "coin": 0
+      },
+      "spentGrain": 0,
+      "recruited": 0,
+      "repaired": 0,
+      "defeated": 26
+    }
+  ],
+  "seed": 7,
+  "effects": [
+    {
+      "id": 10574,
+      "kind": "arrow",
+      "age": 0,
+      "x": 17,
+      "y": 8,
+      "toX": 17.37599999999999,
+      "toY": 10,
+      "branch": "marksman"
+    },
+    {
+      "id": 10575,
+      "kind": "arrow",
+      "age": 0,
+      "x": 16,
+      "y": 11,
+      "toX": 17.37599999999999,
+      "toY": 10,
+      "branch": "exorcist"
+    },
+    {
+      "id": 10576,
+      "kind": "fall",
+      "age": 0,
+      "x": 17.37599999999999,
+      "y": 10,
+      "figure": "effigy"
+    }
+  ],
+  "gateShield": 0,
+  "volleyReady": false,
+  "eveningElapsed": 1400,
+  "pendingMs": 0,
+  "nextId": 10577,
+  "spawns": [
+    {
+      "lane": "west",
+      "kind": "siege-effigy",
+      "time": 1200
+    },
+    {
+      "lane": "west",
+      "kind": "standard-bearer",
+      "time": 2070
+    },
+    {
+      "lane": "west",
+      "kind": "goblin",
+      "time": 2940
+    },
+    {
+      "lane": "west",
+      "kind": "specter",
+      "time": 3810
+    },
+    {
+      "lane": "west",
+      "kind": "spider",
+      "time": 4680
+    },
+    {
+      "lane": "east",
+      "kind": "specter",
+      "time": 6660
+    },
+    {
+      "lane": "east",
+      "kind": "soul-stone",
+      "time": 7580
+    },
+    {
+      "lane": "east",
+      "kind": "specter",
+      "time": 8500
+    },
+    {
+      "lane": "east",
+      "kind": "specter",
+      "time": 9420
+    },
+    {
+      "lane": "east",
+      "kind": "siege-effigy",
+      "time": 10340
+    },
+    {
+      "lane": "west",
+      "kind": "black-dragon",
+      "time": 13200
+    },
+    {
+      "lane": "east",
+      "kind": "specter",
+      "time": 21960
+    },
+    {
+      "lane": "east",
+      "kind": "specter",
+      "time": 22800
+    },
+    {
+      "lane": "east",
+      "kind": "spider",
+      "time": 23640
+    },
+    {
+      "lane": "east",
+      "kind": "specter",
+      "time": 24480
+    },
+    {
+      "lane": "east",
+      "kind": "goblin",
+      "time": 25320
+    },
+    {
+      "lane": "west",
+      "kind": "effigy",
+      "time": 30900
+    },
+    {
+      "lane": "west",
+      "kind": "siege-effigy",
+      "time": 31850
+    },
+    {
+      "lane": "west",
+      "kind": "goblin",
+      "time": 32800
+    },
+    {
+      "lane": "west",
+      "kind": "effigy",
+      "time": 33750
+    },
+    {
+      "lane": "west",
+      "kind": "spider",
+      "time": 34700
+    },
+    {
+      "lane": "east",
+      "kind": "effigy",
+      "time": 40960
+    },
+    {
+      "lane": "east",
+      "kind": "effigy",
+      "time": 42010
+    },
+    {
+      "lane": "east",
+      "kind": "goblin",
+      "time": 43060
+    },
+    {
+      "lane": "east",
+      "kind": "spider",
+      "time": 44110
+    },
+    {
+      "lane": "east",
+      "kind": "effigy",
+      "time": 45160
+    }
+  ],
+  "laterTrait": "resupply",
+  "guardian": "white-tiger",
+  "guardianCharge": 100,
+  "frontierTraits": {},
+  "guardianCover": 0,
+  "bossWarning": null,
+  "campaignTraits": {
+    "79": "mountain-provisions",
+    "91": "temple-rite"
+  },
+  "expeditionSiegeIndex": 0
+}

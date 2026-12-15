@@ -1,0 +1,24 @@
+{
+  "name": "cheongsol-village",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.ts",
+    "test:mobile": "node tests/mobile-play.mjs",
+    "test:balance:112": "node tests/balance-112.mjs",
+    "test:mobile:112": "node tests/mobile-red-cliff.mjs",
+    "test:mobile:128": "node tests/mobile-illustrated-128.mjs"
+  },
+  "dependencies": {
+    "phaser": "4.2.1"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1",
+    "typescript": "^6.0.0",
+    "vite": "^8.4.1"
+  }
+}
